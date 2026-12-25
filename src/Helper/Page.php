@@ -88,7 +88,7 @@ class Page
                 '<th><div class="bpr_preview_title">' .
                 esc_html("Preview") .
                 "</div></th>";
-            $html .= "<tr>";
+            $html .= "</tr>";
             foreach ($decoded_data as $key => $value) {
                 $html .= '<tr class="bpr_copy-text">';
                 $html .=
